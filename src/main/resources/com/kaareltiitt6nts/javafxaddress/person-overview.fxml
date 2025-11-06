@@ -12,7 +12,7 @@
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kaareltiitt6nts.javafxaddress.PersonOverviewController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@theme-dark.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kaareltiitt6nts.javafxaddress.PersonOverviewController">
    <children>
       <SplitPane dividerPositions="0.4214046822742475" prefHeight="400.0" prefWidth="600.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
         <items>
@@ -29,9 +29,9 @@
                   </TableView>
                </children>
             </AnchorPane>
-          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="630.0">
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="630.0" styleClass="background">
                <children>
-                  <Label text="People" AnchorPane.leftAnchor="5.0" AnchorPane.topAnchor="5.0">
+                  <Label styleClass="label-header" text="People" AnchorPane.leftAnchor="5.0" AnchorPane.topAnchor="5.0">
                      <font>
                         <Font size="30.0" />
                      </font>
@@ -56,12 +56,12 @@
                         <Label text="City" GridPane.rowIndex="3" />
                         <Label text="Postal Code" GridPane.rowIndex="4" />
                         <Label text="Birthday" GridPane.rowIndex="5" />
-                        <Label fx:id="firstNameLabel" layoutX="10.0" layoutY="17.0" GridPane.columnIndex="1" />
-                        <Label fx:id="lastNameLabel" layoutX="10.0" layoutY="47.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                        <Label fx:id="streetLabel" layoutX="10.0" layoutY="77.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-                        <Label fx:id="cityLabel" layoutX="10.0" layoutY="107.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                        <Label fx:id="postalCodeLabel" layoutX="10.0" layoutY="137.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
-                        <Label fx:id="birthdayLabel" layoutX="10.0" layoutY="167.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                        <Label fx:id="firstNameLabel" layoutX="10.0" layoutY="17.0" styleClass="label-bright" GridPane.columnIndex="1" />
+                        <Label fx:id="lastNameLabel" layoutX="10.0" layoutY="47.0" styleClass="label-bright" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                        <Label fx:id="streetLabel" layoutX="10.0" layoutY="77.0" styleClass="label-bright" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                        <Label fx:id="cityLabel" layoutX="10.0" layoutY="107.0" styleClass="label-bright" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                        <Label fx:id="postalCodeLabel" layoutX="10.0" layoutY="137.0" styleClass="label-bright" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                        <Label fx:id="birthdayLabel" layoutX="10.0" layoutY="167.0" styleClass="label-bright" GridPane.columnIndex="1" GridPane.rowIndex="5" />
                      </children>
                   </GridPane>
                   <ButtonBar prefHeight="40.0" prefWidth="200.0" AnchorPane.bottomAnchor="5.0" AnchorPane.rightAnchor="5.0">
