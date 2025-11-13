@@ -1,5 +1,7 @@
 package com.kaareltiitt6nts.javafxaddress.Model;
 
+import com.kaareltiitt6nts.javafxaddress.Util.LocalDateAdapter;
+import jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
 import javafx.beans.property.*;
 
 import java.time.LocalDate;
@@ -86,6 +88,7 @@ public class Person {
         return city;
     }
 
+    @XmlJavaTypeAdapter(LocalDateAdapter.class)
     public LocalDate getBirthday() {
         return birthday.get();
     }
